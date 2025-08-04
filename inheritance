@@ -10,4 +10,16 @@ public:
 
 class Dog : public Animal {
 public:
+    void eat() {
+        cout << "This animal eats food." << endl;
+    }
+};
+
+int main() {
+    Dog myDog;
+    myDog.eat();   // inherited from Animal
+    myDog.bark();  // defined in Dog
+    return 0;
+}
+
 
